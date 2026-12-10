@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="John Glendenning">
 <meta name="dcterms.date" content="2026-11-17">
 
 <title>EPPS 6302 Methods of Data Collection and Production: Assignment 8 – John Glendenning</title>
@@ -158,6 +159,14 @@ window.Quarto = {
  <span class="menu-text">EPPS6302</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-epps6302">    
+        <li>
+    <a class="dropdown-item" href="./stout_finalproject.pdf" target="_blank">
+ <span class="dropdown-text">Project PDF</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://martinez2k18.shinyapps.io/kalshi-texas-vs-nation/" target="_blank">
+ <span class="dropdown-text">Final Project Shiny App</span></a>
+  </li>  
         <li>
     <a class="dropdown-item" href="./Assignment01.html">
  <span class="dropdown-text">Assignment 01</span></a>
@@ -346,6 +355,12 @@ window.Quarto = {
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>John Glendenning </p>
+          </div>
+  </div>
     
     <div>
     <div class="quarto-title-meta-heading">Published</div>
@@ -664,15 +679,15 @@ How this page renders
 <div class="cell">
 <div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="fu">readLines</span>(ws_log), <span class="at">sep =</span> <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>INFO [2026-11-17 13:27:48] Starting deterministic linkage...
-INFO [2026-11-17 13:27:48] Applying Rule 1: Last name + First name + DOB
-INFO [2026-11-17 13:27:48] Rule 1 found 80 matches
-INFO [2026-11-17 13:27:48] Applying Rule 2: Last name + First initial + DOB
-INFO [2026-11-17 13:27:48] Rule 2 found 9 matches
-INFO [2026-11-17 13:27:48] Applying Rule 3: Last name + First name + DOB (±1 day)
-INFO [2026-11-17 13:27:48] Rule 3 found 4 matches
-INFO [2026-11-17 13:27:48] Assessing linkage quality against validation set...
-INFO [2026-11-17 13:27:48] Running sensitivity analysis on thresholds...</code></pre>
+<pre><code>INFO [2026-11-17 13:30:25] Starting deterministic linkage...
+INFO [2026-11-17 13:30:25] Applying Rule 1: Last name + First name + DOB
+INFO [2026-11-17 13:30:25] Rule 1 found 80 matches
+INFO [2026-11-17 13:30:25] Applying Rule 2: Last name + First initial + DOB
+INFO [2026-11-17 13:30:25] Rule 2 found 9 matches
+INFO [2026-11-17 13:30:25] Applying Rule 3: Last name + First name + DOB (±1 day)
+INFO [2026-11-17 13:30:25] Rule 3 found 4 matches
+INFO [2026-11-17 13:30:26] Assessing linkage quality against validation set...
+INFO [2026-11-17 13:30:26] Running sensitivity analysis on thresholds...</code></pre>
 </div>
 </div>
 <p>The script ran without error. Its three rules link 93 pairs (80, 9, 4), which leaves 407 TRS and 407 TEA records — 165,649 pairs — for the probabilistic step. Two things in the printed metrics need care:</p>
